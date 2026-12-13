@@ -5,6 +5,12 @@ Aplicación móvil de comandas para una cafetería (mesero → cocina), desarrol
 Curso: Desarrollo de Aplicaciones Móviles II · UNAMAD 2026-II
 Autor: Diaz Ancco, Jorge Antonio
 
+## Funciones principales
+- Puestos de trabajo: mesero, cocina y administrador (con PIN).
+- Comandas con notas, pedidos adicionales, monitor de cocina con avisos y productos agotados.
+- Carta, mesas y resumen del día administrables desde la app.
+- Sincronización entre celulares con un servidor propio (Python) publicado con Cloudflare Tunnel.
+
 ## Contenido
 - `2_Codigo_Fuente_AromaGrano.zip`: código fuente completo del proyecto de Android Studio, junto con el servidor de comandas (`servidor/`) y los scripts de documentación.
 
