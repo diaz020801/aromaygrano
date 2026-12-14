@@ -9,6 +9,7 @@ Autor: Diaz Ancco, Jorge Antonio
 - Puestos de trabajo: mesero, cocina y administrador (con PIN).
 - Comandas con notas, pedidos adicionales, monitor de cocina con avisos y productos agotados.
 - Carta, mesas y resumen del día administrables desde la app.
+- Precios con IGV incluido y caja con método de pago y cálculo de vuelto.
 - Sincronización entre celulares con un servidor propio (Python) publicado con Cloudflare Tunnel.
 
 ## Contenido
